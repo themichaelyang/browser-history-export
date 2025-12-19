@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Chrome History Export</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Chrome History Export</h1>
+    
+    <div class="options">
+      <label>
+        <span>Time Range:</span>
+        <select id="timeRange">
+          <option value="1">Last 24 hours</option>
+          <option value="7">Last 7 days</option>
+          <option value="30">Last 30 days</option>
+          <option value="90">Last 90 days</option>
+          <option value="0" selected>All time</option>
+        </select>
+      </label>
+      
+      <label>
+        <span>Export Format:</span>
+        <select id="exportFormat">
+          <option value="json">JSON</option>
+          <option value="csv">CSV</option>
+        </select>
+      </label>
+    </div>
+    
+    <button id="exportBtn">Export History</button>
+    
+    <div id="status"></div>
+    <div id="progress"></div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

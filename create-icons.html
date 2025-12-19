@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Create Extension Icons</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f0f0f0;
+    }
+    .icon-container {
+      margin: 20px;
+      display: inline-block;
+    }
+    .icon {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 20%;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .icon svg {
+      fill: white;
+    }
+    .label {
+      text-align: center;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Screenshot these icons at their specified sizes</h1>
+  <p>Right-click each icon and use browser dev tools or screenshot tool to capture at exact dimensions.</p>
+  
+  <div class="icon-container">
+    <div class="icon" style="width: 128px; height: 128px;">
+      <svg width="80" height="80" viewBox="0 0 24 24">
+        <path d="M13 3c-4.97 0-9 4.03-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42C8.27 19.99 10.51 21 13 21c4.97 0 9-4.03 9-9s-4.03-9-9-9zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/>
+      </svg>
+    </div>
+    <div class="label">128x128 (icon128.png)</div>
+  </div>
+  
+  <div class="icon-container">
+    <div class="icon" style="width: 48px; height: 48px;">
+      <svg width="30" height="30" viewBox="0 0 24 24">
+        <path d="M13 3c-4.97 0-9 4.03-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42C8.27 19.99 10.51 21 13 21c4.97 0 9-4.03 9-9s-4.03-9-9-9zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/>
+      </svg>
+    </div>
+    <div class="label">48x48 (icon48.png)</div>
+  </div>
+  
+  <div class="icon-container">
+    <div class="icon" style="width: 16px; height: 16px;">
+      <svg width="12" height="12" viewBox="0 0 24 24">
+        <path d="M13 3c-4.97 0-9 4.03-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42C8.27 19.99 10.51 21 13 21c4.97 0 9-4.03 9-9s-4.03-9-9-9zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/>
+      </svg>
+    </div>
+    <div class="label">16x16 (icon16.png)</div>
+  </div>
+
+  <hr>
+  <h2>Alternative: Use an online converter</h2>
+  <p>You can also use an online SVG to PNG converter. Here's the SVG code:</p>
+  <textarea style="width: 100%; height: 150px; font-family: monospace;">
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="url(#grad)"/>
+  <path d="M69.33 16c-26.51 0-48 25.6-48 57.2H5.33l20.75 24.7.37.89L48 73.2H26.67c0-24.57 16.69-44.5 37.33-44.5s37.33 19.93 37.33 44.5-16.69 44.5-37.33 44.5c-10.3 0-19.63-5.01-26.35-13.07l-7.58 9.01C37.44 126.93 52.72 133.2 69.33 133.2c26.51 0 48-25.6 48-57.2s-21.49-57.2-48-57.2zm-5.33 31.7v31.75l22.83 16.13 3.84-7.68-18.67-13.2V47.7h-8z" fill="white"/>
+</svg>
+  </textarea>
+</body>
+</html>
